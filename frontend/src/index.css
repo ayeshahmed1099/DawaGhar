@@ -1,0 +1,179 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #071812;
+    color: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  /* Primary Button */
+  .btn-primary {
+    @apply px-6 py-3 text-white rounded-xl font-semibold transition-all duration-200;
+    background: #29D28B;
+  }
+
+  .btn-primary:hover {
+    background: #1AA66B;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(41, 210, 139, 0.25);
+  }
+
+  /* Secondary Button */
+  .btn-secondary {
+    @apply px-6 py-3 text-white rounded-xl font-semibold border transition-all duration-200;
+    background: rgba(41, 210, 139, 0.08);
+    border-color: rgba(41, 210, 139, 0.25);
+  }
+
+  .btn-secondary:hover {
+    background: rgba(41, 210, 139, 0.15);
+    border-color: rgba(41, 210, 139, 0.4);
+  }
+
+  /* Ghost Button */
+  .btn-ghost {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200;
+    color: #29D28B;
+  }
+
+  .btn-ghost:hover {
+    background: rgba(41, 210, 139, 0.1);
+  }
+
+  /* Cards */
+  .card {
+    @apply rounded-2xl p-6;
+    background: #0D241B;
+    border: 1px solid rgba(26, 166, 107, 0.2);
+  }
+
+  .card-hover {
+    @apply rounded-2xl p-6 transition-all duration-300;
+    background: #0D241B;
+    border: 1px solid rgba(26, 166, 107, 0.2);
+  }
+
+  .card-hover:hover {
+    border-color: #29D28B;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(41, 210, 139, 0.12);
+  }
+
+  /* Inputs */
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl outline-none text-white transition-all duration-200;
+    background: #0D241B;
+    border: 1px solid rgba(26, 166, 107, 0.3);
+  }
+
+  .input-field:focus {
+    border-color: #29D28B;
+    box-shadow: 0 0 0 3px rgba(41, 210, 139, 0.15);
+  }
+
+  /* Badges */
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .badge-success {
+    background: rgba(41, 210, 139, 0.15);
+    color: #29D28B;
+  }
+
+  .badge-warning {
+    background: rgba(245, 184, 66, 0.15);
+    color: #F5B842;
+  }
+
+  /* Gradient Text */
+  .gradient-text {
+    background: linear-gradient(
+      135deg,
+      #29D28B 0%,
+      #1AA66B 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Hero Background */
+  .gradient-hero {
+    background: linear-gradient(
+      135deg,
+      #071812 0%,
+      #0D241B 50%,
+      #133328 100%
+    );
+  }
+
+  /* Glass Effect */
+  .glass-dark {
+    background: rgba(13, 36, 27, 0.75);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(41, 210, 139, 0.15);
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #071812;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1AA66B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #29D28B;
+}
+
+/* Floating Animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Pulse Glow Animation */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(41, 210, 139, 0.3);
+  }
+
+  50% {
+    box-shadow: 0 0 40px rgba(41, 210, 139, 0.5);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Urdu Font */
+.urdu-text {
+  font-family: 'Noto Nastaliq Urdu', serif;
+}
